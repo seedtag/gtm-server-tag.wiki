@@ -13,11 +13,17 @@ Lead events need a specific configuration.
 ### GTM Web Container
 
 You need to have configured a Google Tag from Google Analytics.
-The configuration parameter **server_container_url** must be set to your GTM Server Container.
 
 <img src="https://github.com/seedtag/gtm-server-tag/wiki/images/gtm-web-google-tag.png" width=800 />
 
+Google Tag should be configured to trigger on any pages and send events to GTM Server Container.
+You must set your Google Tag ID (you can take it from your Google Analytics account).
+The configuration parameter **server_container_url** must be set to your GTM Server Container url.
+
+<img src="https://github.com/seedtag/gtm-server-tag/wiki/images/gtm-server-google-tag-config.png" width=800 />
+
 If you want to track Lead events, you need to configure a **Google Analytics: GA4 Event** with an Event Name set to **seedtag.lead**.
+You must set your Measurement ID to the same value than Google Tag ID in the Google Tag you have configured before.
 The trigger depends on your usecase.
 If you have multiple lead events to track, you must pass an Event parameter named **event_data**.
 In this example, we use {{Click ID}} as value but you can pass any meaningful value.
